@@ -95,6 +95,20 @@ footer p{margin:24px 0;line-height:1.8}
 .demo .record{margin:16px 0 11px;padding:11px 25px;color:#183744;background:#ffdb89;box-shadow:0 2px #a56b25}
 .demo .record:hover{color:var(--ink);background:#ffedbb}
 .demo [hidden]{display:none}
+.demo .meter-track{height:5px;width:120px;margin:7px auto 0;background:#071f2e;border-radius:4px;overflow:hidden;visibility:hidden}
+.demo .meter-track.is-on{visibility:visible}
+.meter-track span{display:block;height:100%;background:#91f4d8;transform-origin:left}
+.demo-prefs,.demo-prefs label{display:flex;align-items:center;justify-content:center;gap:5px}
+.demo-prefs{font-size:13px;gap:13px;flex-wrap:wrap;color:#fff;margin:8px auto 0}
+.demo-prefs>span{color:#c4e8ec}
+.demo-prefs label{min-height:32px;cursor:pointer}
+.demo-prefs input{width:16px;height:16px;accent-color:#a3f2dd;margin:0}
+.demo-prefs label:has(:disabled){opacity:.65;cursor:default}
+.demo-prefs+.record{margin-top:9px}
+.whats-new{margin:0 0 18px}
+.whats-new ul{padding:6px 0 8px 1.35em;margin:0;font-size:15px}
+.whats-new li+li{margin-top:6px}
+@media(max-width:380px){.demo-prefs{font-size:12px;gap:8px}}
 .demo p{padding:0 16px;max-width:32em;min-height:3.7em;text-wrap:balance;font-size:13px;color:white}
 .jump{justify-content:space-evenly;padding:18px 0;border-block:1px solid var(--line);gap:14px;flex-wrap:wrap}
 .reading{max-width:980px;margin:auto;padding-bottom:84px}

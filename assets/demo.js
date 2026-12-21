@@ -3,6 +3,11 @@
   if (!root) return;
   const button = root.querySelector('.record');
   const modes = root.querySelector('.modes');
+  const prefs = root.querySelector('.demo-prefs');
+  const decimal = prefs.querySelector('[name=decimal]');
+  const meter = prefs.querySelector('[name=meter]');
+  const track = root.querySelector('.meter-track');
+  const fill = track.querySelector('span');
   const picture = root.querySelector('img');
   const big = root.querySelector('.digits');
   const small = root.querySelector('.secondary');
@@ -43,7 +48,14 @@
     }
     const [, label, image] = phases[idx];
     const left = due - elapsed;
-    const seconds = Math.ceil(left / 1000) + '秒';
+    const inWindow = left <= 10000;
+    const precise = decimal.checked && mode !== 'clock' && inWindow;
+    const showMeter = meter.checked && inWindow;
+    const tenths = Math.ceil(left / 100);
+    const seconds = (precise ? (tenths / 10).toFixed(1) : Math.ceil(left / 1000)) + '秒';
+    track.classList.toggle('is-on', showMeter);
+    fill.style.transform = 'scaleX(' + (showMeter ? tenths / 100 : 0) + ')';
+    decimal.disabled = mode === 'clock';
     if (picture.getAttribute('src') !== image) picture.setAttribute('src', image);
     if (note.textContent !== label) note.textContent = label;
     big.textContent = mode === 'seconds' ? seconds : clock(remaining - due);
@@ -55,9 +67,15 @@
         ? '床が出るたびに、次の床の予定時刻に切り替わります。'
         : elapsed < first
           ? '記録から5.5秒後に最初の床が出ます。残り秒数は切り上げて表示します。'
-          : '次の床までの残り秒数です。1秒未満の端数は切り上げます。';
-    if (start !== null) {
-      const wait = mode === 'clock' ? left : left - (Math.ceil(left / 1000) - 1) * 1000;
+          : decimal.checked
+            ? '残り10秒から小数第1位まで表示します。床が出るたびに次の予告に切り替わります。'
+            : '次の床までの残り秒数です。1秒未満の端数は切り上げます。';
+    if (start !== null && !document.hidden) {
+      // Recompute from elapsed time at the next visible tick, even after tab suspension.
+      const unit = precise || showMeter ? 100 : 1000;
+      const wait = mode === 'clock' && !showMeter
+        ? (meter.checked ? left - 10000 : left)
+        : left - (Math.ceil(left / unit) - 1) * unit;
       timer = window.setTimeout(paint, Math.max(1, Math.ceil(wait)));
     }
   }
@@ -79,6 +97,8 @@
     if (document.hidden) window.clearTimeout(timer);
     else if (start !== null) paint();
   });
-  modes.hidden = button.hidden = false;
+  decimal.addEventListener('change', paint);
+  meter.addEventListener('change', paint);
+  prefs.hidden = modes.hidden = button.hidden = false;
   paint();
 })();
