@@ -5,7 +5,7 @@
 <title>XTimer 2 ベータ版 | DQXツール集 | IR Lab</title><link rel="canonical" href="https://dqx.irlab.dev/xtimer/">
 <meta property="og:title" content="XTimer 2 ベータ版 | DQXツール集 | IR Lab"><meta property="og:description" content="DQXの戦闘タイマー「XTimer」は、次の床の出現や技の効果が切れるタイミングを画面と音でお知らせします。Windows 11用の無料ベータ版を配布中です。"><meta property="og:type" content="website"><meta property="og:url" content="https://dqx.irlab.dev/xtimer/"><meta property="og:locale" content="ja_JP">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/site.css?v=20261221-4"></head>
+<link rel="stylesheet" href="../assets/site.css?v=20261221-5"></head>
 <body id="top"><a class="skip" href="#main">本文へ移動</a>
 <header><div class="wrap row"><a class="brand" href="../"><img src="../assets/mark.svg" alt="" width="37" height="37">IR Lab<span>DQX</span></a>
 <nav aria-label="サイト内"><a href="../#tools">ツール</a><a href="../#news">お知らせ</a><a class="out" href="https://github.com/innocentroad/XTimer/issues">不具合報告 <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav></div></header>
@@ -27,8 +27,24 @@
 <button class="record" type="button" hidden>サークルを記録</button>
 <p>最初の床が出る5.5秒前の表示例です。残り秒数は切り上げて表示します。</p>
 </div></section>
-<nav class="jump" aria-label="XTimerの目次"><a href="#features">できること</a><a href="#download">ダウンロード</a><a href="#start">使い方</a><a href="#faq">よくある質問</a><a href="#terms">利用規約</a></nav>
+<nav class="jump" aria-label="XTimerの目次"><a href="#battle">使用イメージ</a><a href="#features">できること</a><a href="#download">ダウンロード</a><a href="#start">使い方</a><a href="#faq">よくある質問</a><a href="#terms">利用規約</a></nav>
 <div class="reading">
+<section id="battle" aria-labelledby="battle-heading">
+<h2 id="battle-heading">戦闘中の使用イメージ</h2>
+<p>ルベランギス戦での表示例です。画面中央を広く使えるように、床の予告を左上、行動表を右上、操作ボタンを左下に配置しています。</p>
+<a class="battle-full" href="../assets/xtimer-rubelangis.png" target="_blank" rel="noopener">
+<img src="../assets/xtimer-rubelangis.png" width="1919" height="1080" alt="ルベランギス戦のゲーム画面にXTimerを重ねた様子" decoding="async">
+<span>原寸画像を開く ↗</span></a>
+<div class="battle-parts">
+<div><div class="battle-zoom cue" aria-hidden="true"></div><h3>左上　床の予告</h3>
+<p>次の床が出る予定時刻は残り8分36秒。「線上・早」と床の図で、位置と判定の早さを確認できます。</p></div>
+<div><div class="battle-zoom actions" aria-hidden="true"></div><h3>右上　行動表</h3>
+<p>HP90％の行動表です。A・Bのランダム行動と、Cの決まった行動順を見比べられます。</p></div>
+<div><div class="battle-zoom controls" aria-hidden="true"></div><h3>左下　画面ボタン</h3>
+<p>左右の三角ボタンでHP域を切り替えます。「グランド」を押すと、グランドカラミティの周期を記録できます。</p></div>
+</div>
+<small class="battle-credit">このページで利用している株式会社スクウェア・エニックスを代表とする共同著作者が権利を所有する画像の転載・配布は禁止いたします。<br>(C) ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX All Rights Reserved.</small>
+</section>
 <section id="features"><h2>こんな場面で使えます</h2><div class="uses">
 <div><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 14h5l3-9 4 14 3-8 2 3h3"/></svg><h3>ボムの爆発や床の出現を予測</h3><p>デルメゼⅣのボムを複数記録して、それぞれの爆発予定時刻を確認できます。敵の残りHPに合わせて床の周期や行動表も切り替えられます。</p></div>
 <div><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18M12 7v6l4 2"/></svg><h3>仲間の技の効果時間を管理</h3><p>仲間が「奇跡の雨」を使ったときに記録すると、効果が切れるまでの時間や、次に使えるまでの時間を確認できます。</p></div>
