@@ -135,8 +135,8 @@ details[open] a{display:inline-block}
 .package details{border-top:1px solid #bdd6d0;font-size:14px}
 .package summary{padding:10px 0}
 ol{list-style:none;padding:0;counter-reset:steps}
-li{padding-left:58px;position:relative;margin:27px 0}
-li:before{counter-increment:steps;content:counter(steps);position:absolute;left:0;top:-3px;background:#daeee5;color:#006257;text-align:center;width:38px;border-radius:50%;font:700 18px/38px "Segoe UI",sans-serif}
+ol>li{padding-left:58px;position:relative;margin:27px 0}
+ol>li:before{counter-increment:steps;content:counter(steps);position:absolute;left:0;top:-3px;background:#daeee5;color:#006257;text-align:center;width:38px;border-radius:50%;font:700 18px/38px "Segoe UI",sans-serif}
 figure{margin:15px 0}
 figure img{height:auto}
 figcaption{margin-top:6px}
@@ -161,6 +161,6 @@ kbd{border:1px solid #b0c6be;border-bottom-width:2px;border-radius:5px;padding:0
   .crumb{margin:18px 0}.detail{padding:8px 0 28px}.summary h1{font-size:48px}.summary img{width:42px;height:42px}.summary p{margin:14px 0}.choices{font-size:14px}.btn{padding:13px 19px;font-size:15px;gap:10px}
   .demo{margin-top:28px;min-height:0;padding:30px 0 18px}.demo h2{font-size:18px;margin-top:16px}.demo-title{margin:5px 0 10px}.demo .hud{min-height:112px}.demo .record{font-size:15px;margin:20px 0 10px}.demo p{font-size:12px}
   .jump{gap:10px 0;justify-content:space-between;font-size:clamp(11px,3.25vw,14px)}.reading section{padding-top:39px}.reading{padding-bottom:50px}.uses div{margin-top:21px}.uses div>svg{float:left;width:22px;height:22px;margin:1px 9px 0 0}.reading h3{font-size:17px}
-  li{padding-left:41px;margin:23px 0}li:before{width:30px;line-height:30px;font-size:16px}.legal{padding:13px;font-size:14px}details{font-size:15px}figcaption{font-size:12px}
+  ol>li{padding-left:41px;margin:23px 0}ol>li:before{width:30px;line-height:30px;font-size:16px}.legal{padding:13px;font-size:14px}details{font-size:15px}figcaption{font-size:12px}
 }
 @media(max-width:380px){.wrap{width:calc(100% - 30px)}.copy{padding:18px}.features{font-size:11px}.features span+span{padding-left:5px;margin-left:5px}.brand{gap:5px}.product img{width:32px;height:32px}.demo .digits{font-size:42px}.readout{min-width:140px}.modes button{padding-inline:11px}.featured .digits{font-size:42px}header nav{gap:10px}.get>div{padding:15px}.choices{gap:12px}.summary .btn{padding:12px 13px}}
