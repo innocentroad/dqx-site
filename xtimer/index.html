@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f9f5"><meta name="description" content="Windows 11用の非公式戦闘タイマー。強敵、防衛軍、バトルトリニティなど35件のプリセットに対応。ダウンロードと使い方。">
+<title>XTimer 2 ベータ版 | DQXツール集 | IR Lab</title><link rel="canonical" href="https://dqx.irlab.dev/xtimer/">
+<meta property="og:title" content="XTimer 2 ベータ版 | DQXツール集 | IR Lab"><meta property="og:description" content="Windows 11用の非公式戦闘タイマー。強敵、防衛軍、バトルトリニティなど35件のプリセットに対応。ダウンロードと使い方。"><meta property="og:type" content="website"><meta property="og:url" content="https://dqx.irlab.dev/xtimer/"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css"></head>
+<body id="top"><a class="skip" href="#main">本文へ移動</a>
+<header><div class="wrap row"><a class="brand" href="../"><img src="../assets/mark.svg" alt="" width="37" height="37">IR Lab<span>DQX</span></a>
+<nav aria-label="サイト内"><a href="../#tools">ツール</a><a href="../#news">お知らせ</a><a class="out" href="https://github.com/innocentroad/XTimer/issues">不具合報告 <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav></div></header>
+<main id="main"><div class="wrap"><div class="crumb"><a href="../">DQXツール集</a>　/　XTimer</div>
+<section class="detail">
+<div class="summary"><div class="kicker">BATTLE TIMER</div><div class="product"><img width="53" height="53" alt="" src="../assets/timer.ico"><h1>XTimer</h1></div>
+<div class="version">2.0.0-beta.1　<span>公開ベータ版</span></div>
+<p>次の床まで、あと何秒？<br>ボスの技や仲間の特技を記録すると、次の予定を画面と音でお知らせします。</p>
+<div class="features"><span>Windows 11 x64</span><span>無料</span><span>インストール不要</span></div><div class="choices"><a class="btn" href="#download"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> ダウンロード</a><a href="#start">使い方を見る</a></div></div>
+<div class="demo scene" data-first="5500" data-demo='[[23600, "1　線上・早", "../assets/R90_A1.png"], [20750, "2　線上・遅", "../assets/R90_A2.png"], [23600, "3　金網・早", "../assets/R90_B.png"], [20750, "4　線上・遅", "../assets/R90_A1.png"], [25000, "5　外周・早", "../assets/R90_C.png"], [20750, "6　金網・遅", "../assets/R90_B.png"]]'>
+<div class="tag">操作見本</div><div class="demo-title">ルベランギスⅢ　／　サークル</div>
+<div class="hud"><div class="map"><img width="110" height="110" src="../assets/R90_A1.png" alt="次の床の予告図"></div>
+<div><output aria-live="polite">1　線上・早</output><div class="digits"><small>あと</small><strong>5.5</strong><small>秒</small></div><div class="track"><i></i></div></div></div>
+<button type="button" hidden>サークルを記録</button><p>床の予告の表示例です。</p>
+</div></section>
+<nav class="jump" aria-label="XTimerの目次"><a href="#features">できること</a><a href="#download">ダウンロード</a><a href="#start">使い方</a><a href="#faq">よくある質問</a><a href="#terms">利用規約</a></nav>
+<div class="reading">
+<section id="features"><h2>こんな場面で使えます</h2><div class="uses">
+<div><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 14h5l3-9 4 14 3-8 2 3h3"/></svg><h3>ボスの行動を追う</h3><p>デルメゼⅣのボムを複数記録しながら、HP域に合わせて床の周期や行動表を切り替えられます。</p></div>
+<div><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18M12 7v6l4 2"/></svg><h3>仲間の技を記録する</h3><p>「奇跡の雨」などの効果がいつまで続くか、次に使えるのはいつかを追加ログで確認できます。</p></div>
+<div><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C8 3 3 4 2 4v15c2-.5 6-1 10 1 4-2 8-1.5 10-1V4c-1 0-6-1-10 2v14"/></svg><h3>次の出現場所を知る</h3><p>防衛軍やバトルトリニティでは、残り時間に合わせて物資やジュエルの出現予定を地図に表示できます。</p></div></div>
+</section>
+<section id="download"><h2>ダウンロード</h2>
+<div class="get"><div><h3>ご利用の前に</h3>
+<p>本アプリは非公式です。運営元は<a href="https://support.jp.square-enix.com/contacttop.php?fty=2&amp;id=2620">外部ツールの利用</a>を禁止事項に挙げています。XTimerへの個別の許可は確認していません。手動で使う場合も、<a href="https://support.jp.square-enix.com/rule.php?id=2620&amp;la=0&amp;tag=users">ゲームの利用規約</a>と<a href="https://support.jp.square-enix.com/rule.php?id=450&amp;la=0&amp;tag=sqexaccount">アカウント規約</a>をご確認ください。</p>
+<p>新規設定では<strong>自動開始はオフ</strong>です。有効にすると、選んだゲーム画面をWindowsの画面取得機能で読み取ります。表示時刻や場所は目安です。</p>
+<p><a href="#terms">XTimerの利用規約・再配布条件を読む</a></p>
+</div><div class="package"><h3>XTimer 2.0.0-beta.1</h3><p>Windows 11 x64 ・ 未署名<br>2026年12月21日 公開</p>
+<p class="legacy"><strong>v1.0をお使いの方へ</strong><br>旧版の config.ini は読み込めません。旧版を残して別のフォルダーに展開してください。</p>
+<a class="btn" href="https://github.com/innocentroad/XTimer/releases/download/v2.0.0-beta.1/XTimer-2.0.0-beta.1-win-x64.zip"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> ZIPをダウンロード</a>
+<div class="fine">XTimer-2.0.0-beta.1-win-x64.zip<br>17,593,619 バイト（約 17.6 MB）</div>
+<details><summary>SHA-256 を確認する</summary><code>ea0b683afe115e897add94c865eb338b9b7218a75b1f93ebf0c89eb6af12a08d</code><a href="https://github.com/innocentroad/XTimer/releases/download/v2.0.0-beta.1/XTimer-2.0.0-beta.1-win-x64.zip.sha256">照合用ファイル</a></details>
+<a class="out" href="https://github.com/innocentroad/XTimer/releases/tag/v2.0.0-beta.1">GitHubでリリースを見る <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
+<p class="note">未署名のため、Windowsで発行元を確認できない旨の警告が出ることがあります。入手元に不安があれば実行を控え、セキュリティ機能は有効なままにしてください。</p>
+</section>
+<section id="start"><h2>最初の1分で試す</h2><ol>
+<li><h3>ZIPをすべて展開</h3><p>ダウンロードしたZIPを右クリックし、「すべて展開」を選びます。書き込み可能な場所に展開し、フォルダー内の <b>XTimer.exe</b> を起動してください。ほかのファイルも一緒に使います。</p></li>
+<li><h3>プリセットを選択</h3><p>タイマーを右クリックして「プリセット切替」から選びます。初期のお気に入りはルベランギスⅢとデルメゼⅣです。</p></li>
+<li><h3>「開始」を押して、技を記録</h3><p>設定画面を閉じて「開始」を押します。デルメゼⅣなら「ボム」で予定を追加できます。「停止」で終了します。ゲームを起動せずに試せます。</p><figure><img src="../assets/delmeze.png" width="402" height="32" alt="停止、取消、HP域を戻す・進める、ボム、ブリリアント、ザオトーンの画面ボタン"><figcaption>デルメゼⅣ ・ HP 75%のボタン例</figcaption></figure></li></ol>
+<p class="note">設定画面の「？」または <kbd>F1</kbd> で、そのページの説明を開けます。展開先の Help フォルダーにはオフラインガイドも入っています。</p>
+</section>
+<section id="faq"><h2>よくある質問</h2>
+<details><summary>開始キーが反応しないときは？</summary><p>初期設定の開始・停止は <kbd>F12</kbd> です。設定画面を閉じ、DQXかXTimerを手前にしてください。キーの割り当ては右クリックの「戦闘操作」で確認できます。</p></details>
+<details><summary>ゲーム画面を取得するのはいつですか？</summary><p>自動開始を有効にしたときに、対象のDQX画面をPC上で判定します。通常の自動判定では画像の保存や送信を行いません。ゲームへの操作入力も送りません。</p><p>「入力」の「自動開始・停止」で対象と受付モードを確認できます。終了するときは「オフ」にし、次回も使わない場合は起動時の連戦もオフにしてください。設定を引き継いだ場合は保存値もご確認ください。</p></details>
+<details><summary>以前の設定を引き継げますか？</summary><p>V3形式のポータブル版を使っていた方は、旧フォルダーを保管し、初回起動前に同梱の「更新・復旧.txt」をご覧ください。保存したプリセットが優先されます。v1.0をお使いの方は、新しいフォルダーで設定し直してください。</p></details>
+<details><summary>自分で調整した表やプリセットを配ってもいいですか？</summary><p>無償で、XTimer標準データが元であることと変更点を明記し、実行ファイルと個人情報を含めない場合は、事前連絡なしで共有できます。<a href="#terms">利用規約の第3項</a>をご覧ください。</p></details>
+<details><summary>不具合はどこに報告できますか？</summary><p><a href="https://github.com/innocentroad/XTimer/issues">GitHub Issues</a> で、版番号・操作手順・起きたことをお知らせください。投稿は公開されるため、個人情報や UserData・ログの一式は掲載しないでください。</p></details></section>
+<section id="terms"><h2>利用規約・再配布条件</h2><a href="terms.txt">ZIPと同じ本文をテキストで開く</a>
+<details><summary>利用規約の全文を表示</summary><div class="legal">XTimer 利用規約・再配布条件
+第1版　対象バージョン2.0.0-beta.1　制定日2026年12月21日
+作者　innocentroad
+
+XTimerは、個人が無料で利用できる非公式の戦闘タイマーです。
+ご自身で調整した標準プリセットや表は、第3項の条件で共有できます。
+XTimer本体を誰かに紹介するときは、配布ページのリンクをお知らせください。
+
+<strong>1　この規約の対象</strong>
+
+この規約は、作者が権利を持つXTimerのプログラム、標準プリセット、
+画像、表、ヘルプなどに適用します。第三者の作品には第5項の条件が適用されます。
+法令により権利者の許諾なく行える利用を、この規約で制限するものではありません。
+
+<strong>2　利用できること</strong>
+
+・ご自身が使う複数のPCにXTimerを展開し、使用すること。
+・ご自身のために旧版を保管し、設定やファイルをバックアップすること。
+・ご自身の環境に合わせて、標準の設定や表を編集し、画像や音声を差し替えること。
+・自分で作成し、共有する権利を持つ表、設定例、画像などを他の人と共有すること。
+・操作方法や設定例を紹介するために、XTimerの画面を記事、動画、配信に掲載すること。
+  広告収益のある個人のチャンネルやブログも含みます。
+
+XTimerの画面を紹介する際に、作者への事前連絡は不要です。
+ゲーム映像、音声など第三者の作品が含まれる場合は、各権利者の条件にも従ってください。
+
+<strong>3　調整したデータの共有と本体の再配布</strong>
+
+■ 事前連絡なしで共有できるもの
+
+XTimerの標準プリセットや標準の表を自分で調整した場合は、次の4条件をすべて
+満たせば、調整したプリセットや表を作者への事前連絡・許可なしで共有できます。
+
+（1）無償で共有すること。
+（2）XTimerの標準データを元にしたことを明記すること。
+（3）どこを変更したかを明記すること。
+（4）実行ファイルや個人情報を含めないこと。
+
+出典と変更点は、配布ページや添付の説明文など、受け取る人が読める場所に記載してください。
+記載例
+「XTimer標準の『ルベランギスⅢ』を元に、サークルの初回予告を0.5秒早め、画面ボタンの位置を変更しました。」
+
+調整したデータだけを選んで共有してください。機器情報や個人名を含むフォルダーのパスが
+残っていないか確認し、UserData フォルダーやログを丸ごと渡さないでください。
+第三者の素材を一緒に共有する場合は、第5項に従ってください。
+
+■ 作者の事前許可が必要なもの
+
+・XTimer本体の配布用ZIP、実行ファイル、改変版を有償・無償を問わず他の人に渡すこと。
+  別のサイトへの掲載や、他のソフトへの同梱も含みます。
+・未変更の標準プリセットや標準の表をそのまま配布すること。
+・上記の4条件を満たさずに、調整した標準プリセットや標準の表を配布すること。
+・作者が用意した画像やヘルプを取り出し、元のまま、または変更して配布すること。
+
+XTimer自体を紹介するときは、配布ページへのリンクをご利用ください。
+
+<strong>4　ゲームとの関係</strong>
+
+XTimerは『ドラゴンクエストX　オンライン』の公式製品ではありません。
+運営元からXTimerの利用や配布について個別の許可を得たものではありません。
+本規約による許可は、ゲーム内での利用やゲーム映像の配信を許可するものではありません。
+
+ご利用前にゲームの利用規約、禁止事項、関連するガイドラインをご確認ください。
+手動操作と自動開始のどちらについても、運営元による利用可否の判断や
+アカウントへの影響がないことを作者が保証するものではありません。
+
+ドラゴンクエストX 利用規約
+<a href="https://support.jp.square-enix.com/rule.php?id=2620&amp;la=0&amp;tag=users">https://support.jp.square-enix.com/rule.php?id=2620&amp;la=0&amp;tag=users</a>
+スクウェア・エニックス アカウント規約
+<a href="https://support.jp.square-enix.com/rule.php?id=450&amp;la=0&amp;tag=sqexaccount">https://support.jp.square-enix.com/rule.php?id=450&amp;la=0&amp;tag=sqexaccount</a>
+不正行為の報告窓口に掲載されている禁止事項
+<a href="https://support.jp.square-enix.com/contacttop.php?fty=2&amp;id=2620">https://support.jp.square-enix.com/contacttop.php?fty=2&amp;id=2620</a>
+
+<strong>5　第三者の素材とライブラリ</strong>
+
+第三者の素材とライブラリには、それぞれのライセンスが適用されます。
+第3項の制限は、各ライセンスで認められた複製、改変、再配布などを妨げません。
+
+・同梱のOtoLogicの音素材は、クリエイティブ・コモンズ 表示 4.0 国際
+  （CC BY 4.0）に従って利用・再配布できます。作者名、出典、ライセンスを示し、
+  変更した場合はその旨を表示してください。曲名や出典は「使用素材.txt」にあります。
+  <a href="https://otologic.jp/">https://otologic.jp/</a>
+  <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>
+・XTimer用に変更したSDLの利用条件は「SDL3-LICENSE.txt」をご覧ください。
+・Mozilla Public License 2.0の対象となるSymphoniaのソースとライセンスは
+  「Licenses/Symphonia-source.zip」に収録しています。
+・その他の著作権表示や条件は「使用素材.txt」「NOTICE.txt」と
+  「Licenses」フォルダーをご覧ください。
+
+<strong>6　入力・画面取得とデータの取り扱い</strong>
+
+XTimerはキーやゲームパッドの入力を受けて、タイマーや表示を操作します。
+入力の受付範囲の判定や対象の識別には、前面のウィンドウやプロセスの情報を使います。
+受付範囲を「常時受付」にすると、別のアプリを操作している間も割り当てたキーに反応します。
+
+自動開始は新規設定ではオフです。有効にすると、Windowsの画面取得機能を使い、
+対象のゲーム画面の変化をこのPCで判定します。通常の自動判定では取得した画像を
+ファイルに保存したり、外部へ送信したりしません。ゲームへの操作入力は送りません。
+以前の設定を引き継いだ場合は、自動開始や入力の受付範囲の保存値をご確認ください。
+
+設定、機器情報や動作ログには、利用環境を識別できる情報が含まれる場合があります。
+「UserData」やログをそのまま公開せず、不具合の報告時には必要な箇所だけをお知らせください。
+
+<strong>7　動作とサポート</strong>
+
+表示時刻、通知、行動表や地図は目安です。判定の遅れ、見逃しや誤認識が生じたり、
+ゲームの更新によって内容が合わなくなったりすることがあります。
+更新や設定の移行前には、現在お使いのフォルダーを丸ごと保管してください。
+
+作者は、すべての環境での動作、表示内容の正確性、継続的な更新や個別サポートを
+保証しません。法令上、作者が負う責任を免除または制限するものではありません。
+
+<strong>8　配布元とお問い合わせ</strong>
+
+この規約を改定する場合は、
+適用するバージョンと改定内容を配布ページでお知らせします。
+配布元　<a href="https://dqx.irlab.dev/xtimer/">https://dqx.irlab.dev/xtimer/</a>
+再配布の相談・不具合の報告・権利に関する連絡　<a href="https://github.com/innocentroad/XTimer/issues">https://github.com/innocentroad/XTimer/issues</a>
+</div></details></section></div></div><script src="../assets/demo.js" defer></script></main>
+<footer><div class="wrap"><div class="row"><a class="brand" href="../"><img src="../assets/mark.svg" alt="" width="30" height="30">IR Lab<span>DQX</span></a><a href="#top">ページ上部へ ↑</a></div>
+<p>このサイトは innocentroad が個人で運営する『ドラゴンクエストX　オンライン』の非公式ツール集です。<br>ゲームの運営元や開発元との提携はありません。</p>
+<div class="footlinks"><small>© 2026 innocentroad</small><a href="../xtimer/#terms">XTimer 利用規約</a><a href="https://github.com/innocentroad/XTimer/issues">お問い合わせ <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div></footer>
+</body></html>
