@@ -12,7 +12,7 @@
 <main id="main"><div class="wrap"><div class="crumb"><a href="../">DQXツール集</a>　/　XTimer</div>
 <section class="detail">
 <div class="summary"><div class="kicker">BATTLE TIMER</div><div class="product"><img width="53" height="53" alt="" src="../assets/timer.ico"><h1>XTimer</h1></div>
-<div class="version">2.0.0-beta.3　<span>公開ベータ版</span></div>
+<div class="version">2.0.0-beta.4　<span>公開ベータ版</span></div>
 <p>次の床まで、あと何秒？<br>ボスや仲間の技を記録すると、床が出る時刻や技の効果が切れるまでの時間を画面と音でお知らせします。</p>
 <div class="features"><span>Windows 11 x64</span><span>無料</span><span>インストール不要</span></div><div class="choices"><a class="btn" href="#download"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> ダウンロード</a><a href="#start">使い方を見る</a></div></div>
 <div class="demo scene" data-first="5500" data-remaining="527500" data-demo='[[23600, "1　線上・早", "../assets/R90_A1.png"], [20750, "2　線上・遅", "../assets/R90_A2.png"], [23600, "3　金網・早", "../assets/R90_B.png"], [20750, "4　線上・遅", "../assets/R90_A1.png"], [25000, "5　外周・早", "../assets/R90_C.png"], [20750, "6　金網・遅", "../assets/R90_B.png"]]'>
@@ -23,7 +23,7 @@
 <div class="modes" role="group" aria-label="タイマーの表示" hidden>
 <button type="button" data-mode="clock" aria-pressed="false">予定時刻</button><button type="button" data-mode="seconds" aria-pressed="true">残り秒数</button><button type="button" data-mode="both" aria-pressed="false">両方</button></div>
 <div class="demo-prefs" role="group" aria-label="残り10秒からの表示" hidden>
-<span>残り10秒から</span><label><input type="checkbox" name="decimal">小数表示</label><label><input type="checkbox" name="meter">メーター</label></div>
+<span>残り10秒から</span><label><input type="checkbox" name="decimal">小数表示</label><label><input type="checkbox" name="meter" checked>メーター</label></div>
 <button class="record" type="button" hidden>サークルを記録</button>
 <p>最初の床が出る5.5秒前の表示例です。残り秒数は切り上げて表示します。</p>
 </div></section>
@@ -51,6 +51,13 @@
 <div><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C8 3 3 4 2 4v15c2-.5 6-1 10 1 4-2 8-1.5 10-1V4c-1 0-6-1-10 2v14"/></svg><h3>物資やジュエルの出現を予告</h3><p>防衛軍の物資やバトルトリニティのボーナスジュエルが、いつ、どこに出るかをマップで確認できます。</p></div></div>
 </section>
 <section id="download"><h2>ダウンロード</h2>
+<details class="whats-new"><summary>beta.4 の主な変更点</summary>
+<ul><li>タイマーなどを右クリックして「HUD配置を編集…」を開くと、行動カウントやサブタイマーなどを個別に移動できます。連結したまままとめて動かしたり、位置や大きさをそろえたりできます。</li>
+<li>配置の基準をモニターとDQXウィンドウから選べます。DQX基準では、ウィンドウの移動やサイズ変更に合わせて表示位置が変わります。配置は基準ごとに2通り保存できます。</li>
+<li>共通設定「配信・録画」で、画面キャプチャからの除外とOBS用の透過窓を個別に選べます。どちらも初期設定はオフです。配信に映す14項目の選択、不透明度の変更、一時非表示に対応しました。</li>
+<li>共通設定からログの色や床画像と右列の重ね方、配置ロックなどを変更しやすくしました。新規利用時は主・サブとも残り10秒からメーターを表示し、床画像の上に右列を重ねます。</li>
+<li>標準の行動表では技名の列幅をそろえ、長い技名を略しました。マップの初期位置を右側に移しました。</li>
+</ul></details>
 <details class="whats-new"><summary>beta.3 の主な変更点</summary>
 <ul><li>ゲームパッド設定で、DualSense、DUALSHOCK 4、Xboxの入力図を更新しました。押したボタンが黄色に光り、トリガーの押し込み量を％で確認できます。</li>
 <li>タイムラインの「一括入力」で、予定を行ごと切り取って同じ欄にそのまま貼り付けると、地図の地点や経路、メモも一緒に移ります。</li>
@@ -66,12 +73,12 @@
 <p>XTimerは個人が開発した非公式ツールです。DQXの運営元は<a href="https://support.jp.square-enix.com/contacttop.php?fty=2&amp;id=2620">外部ツールの利用</a>を禁止事項に挙げています。XTimerの利用や配布について、運営元から個別の許可は得ていません。手動で使う場合も、<a href="https://support.jp.square-enix.com/rule.php?id=2620&amp;la=0&amp;tag=users">ゲームの利用規約</a>と<a href="https://support.jp.square-enix.com/rule.php?id=450&amp;la=0&amp;tag=sqexaccount">アカウント規約</a>をご確認ください。</p>
 <p><strong>自動開始は初期設定でオフ</strong>になっています。有効にすると、Windowsの画面取得機能を使って、指定したゲーム画面から戦闘開始を判定します。表示される時刻や出現場所は目安としてご利用ください。</p>
 <p><a href="#terms">XTimerの利用規約・再配布条件を読む</a></p>
-</div><div class="package"><h3>XTimer 2.0.0-beta.3</h3><p>Windows 11 x64 ・ 未署名<br>2026年12月21日 公開</p>
-<p class="legacy"><strong>以前の版から更新する方へ</strong><br>今のフォルダーを残して、別のフォルダーに展開してください。beta.1・beta.2の設定を引き継ぐ場合は、初回起動前に「更新・復旧.txt」をご覧ください。v1.0の config.ini は読み込めません。</p>
-<a class="btn" href="https://github.com/innocentroad/XTimer/releases/download/v2.0.0-beta.3/XTimer-2.0.0-beta.3-win-x64.zip"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> ZIPをダウンロード</a>
-<div class="fine">XTimer-2.0.0-beta.3-win-x64.zip<br>19,351,781 バイト（約 19.4 MB）</div>
-<details><summary>SHA-256 を確認する</summary><code>812dec97c3655f33226088260e2c6cc23cce4efcb83e53eaa950f26532e88029</code><a href="https://github.com/innocentroad/XTimer/releases/download/v2.0.0-beta.3/XTimer-2.0.0-beta.3-win-x64.zip.sha256">照合用ファイル</a></details>
-<a class="out" href="https://github.com/innocentroad/XTimer/releases/tag/v2.0.0-beta.3">GitHubでリリースを見る <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
+</div><div class="package"><h3>XTimer 2.0.0-beta.4</h3><p>Windows 11 x64 ・ 未署名<br>2026年12月22日 公開</p>
+<p class="legacy"><strong>以前の版から更新する方へ</strong><br>今のフォルダーを残して、別のフォルダーに展開してください。beta.1～beta.3の設定を引き継ぐ場合は、初回起動前に「更新・復旧.txt」をご覧ください。v1.0の config.ini は読み込めません。</p>
+<a class="btn" href="https://github.com/innocentroad/XTimer/releases/download/v2.0.0-beta.4/XTimer-2.0.0-beta.4-win-x64.zip"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> ZIPをダウンロード</a>
+<div class="fine">XTimer-2.0.0-beta.4-win-x64.zip<br>21,094,886 バイト（約 21.1 MB）</div>
+<details><summary>SHA-256 を確認する</summary><code>04d959229f00465f21b86284c87f73ffc43d3026f0f8feb0f916e4399584e8a3</code><a href="https://github.com/innocentroad/XTimer/releases/download/v2.0.0-beta.4/XTimer-2.0.0-beta.4-win-x64.zip.sha256">照合用ファイル</a></details>
+<a class="out" href="https://github.com/innocentroad/XTimer/releases/tag/v2.0.0-beta.4">GitHubでリリースを見る <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
 <p class="note">本アプリには電子署名がないため、Windowsで発行元を確認できないという警告が表示される場合があります。入手元に不安があれば実行を控え、セキュリティ機能は有効なままにしてください。</p>
 </section>
 <section id="start"><h2>XTimerの使い方</h2><p>デルメゼⅣのボムを記録してみましょう。ゲームを起動しなくても試せます。</p><ol>
@@ -82,14 +89,16 @@
 <p class="note">設定画面の「？」または <kbd>F1</kbd> で、そのページの説明を開けます。展開先の Help フォルダーにはオフラインガイドも入っています。</p>
 </section>
 <section id="faq"><h2>よくある質問</h2>
+<details><summary>タイマーや表を好きな位置に置けますか？</summary><p>そのままドラッグできます。位置を記憶するには、設定の「位置」で「配置1に保存」か「配置2に保存」を選びます。起動時は最後に使った基準の配置1に戻ります。</p><p>一部だけ動かすときは、タイマーを右クリックして「HUD配置を編集…」を開きます。「まとめてドラッグ」を外すと、選んだ枠とその下につながる枠が動きます。親から独立させる場合は「連結を外す」を使い、最後に「配置を保存」を押してください。</p></details>
+<details><summary>OBSにタイマーや表だけを映すには？</summary><p>共通設定の「配信・録画」でOBS用の出力をオンにし、映したい項目を選びます。手元に表示されている項目だけを出力します。画面ボタンは初期設定では映りません。</p><p>OBSの「ウィンドウキャプチャ」で「XTimer 配信用HUD」を選び、ゲーム映像の上に重ねます。「自動」で映らない場合はWindows Graphics Capture（WGC）を指定してください。まずは1920×1080の等倍で確認し、文字が薄いときは配信用の不透明度を調整してください。</p><p>画面全体を取り込む場合は、手元のHUDをキャプチャから除外する設定も確認してください。配信用HUDだけを隠しても、手元の表示が映ることがあります。録画方式やメニューによっては除外できません。通知音も別に録音される場合があるため、配信前に短い録画でご確認ください。</p></details>
 <details><summary>開始キーが反応しないときは？</summary><p>初期設定では <kbd>F12</kbd> キーでタイマーを開始・停止できます。キーが反応しない場合は、設定画面を閉じて、DQXまたはXTimerをアクティブにしてください。タイマーを右クリックし、「戦闘操作」を開くと、現在のキーの割り当てを確認できます。</p></details>
 <details><summary>ゲーム画面を取得するのはいつですか？</summary><p>自動開始が有効な間、指定したDQXの画面を読み取り、お使いのPC上で戦闘の開始を判定します。通常の自動判定では、取得した画像を保存したり外部に送信したりしません。XTimerからゲームを操作することもありません。</p><p>設定の「入力」→「自動開始・停止」で、対象のゲーム画面を指定できます。自動開始のモードは「オフ」「次の1戦だけ」「連戦」から選べます。今すぐ自動判定を止めるには「オフ」を選びます。次回の起動時も使わない場合は「起動時に連戦」のチェックも外してください。以前の設定を引き継いだ場合は、設定内容をご確認ください。</p></details>
-<details><summary>以前の設定を引き継げますか？</summary><p>v1.0 の config.ini は引き継げません。旧版のフォルダーを残し、別のフォルダーに展開して設定し直してください。</p><p>beta.1・beta.2や開発版でV3形式の設定を使っていた方は、新しいフォルダーに展開し、初回起動前に同梱の「更新・復旧.txt」に沿って必要な設定をコピーしてください。保存したプリセットやボタン配置が優先されます。新版で保存した防衛軍のレーン情報は、旧版で読み込めない場合があります。以前の版に戻すときは、残しておいたフォルダーを設定ごとお使いください。</p></details>
+<details><summary>以前の設定を引き継げますか？</summary><p>v1.0 の config.ini は引き継げません。旧版のフォルダーを残し、別のフォルダーに展開して設定し直してください。</p><p>beta.1～beta.3や開発版でV3形式の設定を使っていた方は、新しいフォルダーに展開し、初回起動前に同梱の「更新・復旧.txt」に沿って必要な設定をコピーしてください。保存したプリセットやボタン配置が優先されます。新版で保存した防衛軍のレーン情報は、旧版で読み込めない場合があります。以前の版に戻すときは、残しておいたフォルダーを設定ごとお使いください。</p></details>
 <details><summary>標準の表やプリセットを自分で調整して配ってもいいですか？</summary><p>はい。無償で共有する場合は、XTimerの標準データを元にしたことと、変更した箇所を明記してください。実行ファイルや個人情報は含めないでください。これらの条件をすべて満たせば、事前の連絡や許可は不要です。<a href="#terms">利用規約の第3項</a>をご覧ください。</p></details>
 <details><summary>不具合はどこに報告できますか？</summary><p><a href="https://github.com/innocentroad/XTimer/issues">GitHub Issues</a> または <a href="https://x.com/innocentroad">X（@innocentroad）</a> へ、お使いのバージョン、操作手順、発生した問題をお知らせください。個人情報や UserData・ログの一式は投稿しないでください。</p></details></section>
 <section id="terms"><h2>利用規約・再配布条件</h2><a href="terms.txt">ZIPに同梱の利用規約をテキストで読む</a>
 <details><summary>利用規約の全文を表示</summary><div class="legal">XTimer 利用規約・再配布条件
-第1版　対象バージョン2.0.0-beta.3　制定日2026年12月21日
+第1版　対象バージョン2.0.0-beta.4　制定日2026年12月21日
 作者　innocentroad
 
 XTimerは、個人が無料で利用できる非公式の戦闘タイマーです。
